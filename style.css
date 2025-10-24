@@ -1,0 +1,203 @@
+* {padding: 0; margin: 0;}
+body {
+    display: grid;
+    grid-template: 80px 600px 1fr 420px 0.5fr 60px / 1fr;
+}
+nav {
+    box-sizing: border-box;
+    border: 1px solid #DFDFDF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+    #icon {
+        background-image: url(images/logo.jpg);
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+        border-radius: 50%;
+        width: 40px;
+        aspect-ratio: 1/1;
+        margin-left: 50px;
+    }
+    #span1 {
+        display: flex;
+        justify-content: space-around;
+        width: 40%;
+    }
+        #span1 a {
+            font-size: 16px;
+            text-decoration: none;
+            color: black;
+        }
+    #span2 {
+        display: flex;
+        justify-content: space-around;
+        width: 15%;
+    }
+        #span2 img {
+            width: 30px;
+            aspect-ratio: 1/1;
+        }
+header {
+    margin-top: 45px;
+    background-image: url(images/header.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: scroll;
+    display: grid;
+    grid-template: 40% 10% 50% / 1fr;
+    align-items: end;
+    padding-left: 10%;
+    padding-bottom: 5%;
+}
+    #text1 {
+        font-size: 48px;
+        color: white;
+    }
+    #text2 {
+        font-size: 24px;
+        color: white;
+    }
+    #button1 {
+        font-size: 16px;
+        background-color: #E88989;
+        border-radius: 5px;
+        width: 230px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+
+    }
+#products {
+    display: grid;
+    grid-template: 80px 1fr 1fr / 150px 150px;
+    width: 100%;
+    justify-content: center;
+    column-gap: 100px;
+    row-gap: 40px;
+    margin-bottom: 50px;
+}
+    #populaire_producten {
+        font-size: 36px;
+        grid-column: 1 / span 2;
+        display: flex;
+        justify-content: center;
+        align-items: end;
+    }
+    .product {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+            .product_photo img {
+                width: 150px;
+                aspect-ratio: 1/1;
+            }
+        .product_description {
+            background-color: #D4B986;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 87px;
+            height: 58px;
+            margin-top: 10px;
+        }
+#description {
+    background-color: #F5EEE1;
+    display: grid;
+    grid-template: 30% 70% / 60% 40%;
+    overflow: hidden;
+}
+    #description_title {
+        font-size: 36px;
+        display: flex;
+        margin-left: 100px;
+        justify-content: start;
+        align-items: center;
+    }
+    #description_text {
+        font-size: 16px;
+        margin-left: 100px;
+        margin-right: 180px;
+        display: flex;
+    }
+    #description_image {
+        grid-column: 2;
+        grid-row: 1/span 2;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+        #description img {
+            width: 500px;
+            height: 312px;
+        }
+#commentaries {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: 35px;
+    margin-top: 100px;
+    margin-bottom: 140px;
+}
+    #commentaries_title {
+        width: 100%;
+        font-size: 36px;
+        display: flex;
+        justify-content: center;
+        justify-items: center;
+        margin-bottom: 50px;
+    }
+    .comment {
+        background-color: #F5EEE1;
+        width: 380px;
+        height: 210px;
+        display: grid;
+        grid-template: 40% 20% 1fr / 1fr;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    .usericon_div {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        margin-left: 18px;
+    }
+    .usericon {
+        width: 42px;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        margin-right: 10px;
+    }
+    .nameuser {
+        font-size: 24px;
+    }
+    .marks {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+    }
+    .marks img {
+        width: 26px;
+        height: 26px;
+    }
+    .comment_text {
+        font-size: 16px;
+        margin-inline: 35px;
+    }
+footer {
+    background-color: #D4B986;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    height: 60px;
+}
